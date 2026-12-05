@@ -4,9 +4,7 @@ CE1103 – Algoritmos y Estructuras de Datos I · Implementación en **Java 17 +
 
 ## Autores
 
-| Nombre | Carné |
-|---|---|---|
-| [COMPLETAR: nombre del integrante  | [COMPLETAR] | [COMPLETAR] |
+Marco Antonio Chavarría León
 
 Nombre oficial del proyecto, grupo y profesor: [COMPLETAR si difieren del título].
 El registro de prompts de IA va en `PROMPTS.md` (integrantes, herramienta y texto exacto de cada prompt): [COMPLETAR].
